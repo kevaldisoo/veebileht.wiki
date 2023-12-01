@@ -1,3 +1,3 @@
-**Kristjan-Erik Kahu:** pealeht ja apoloogia, lehekülgede disaini visandid.
-**Karl-Erik Valdisoo:** veel golfe, GitHubi haldamine.
-**Otto-Cristofer Vanasaun:** golfi alternatiivid, about us, alamlehekülgede headerid ja footerid, veebilehe üles laadimine.
+**Kristjan-Erik Kahu:** pealeht ja apoloogia, lehekülgede disaini visandid. \n
+**Karl-Erik Valdisoo:** veel golfe, GitHubi haldamine. \n
+**Otto-Cristofer Vanasaun:** golfi alternatiivid, about us, alamlehekülgede headerid ja footerid, veebilehe üles laadimine. \n
